@@ -134,7 +134,7 @@ jobs:
           java-version: "25"
 
       - name: Setup Clojure
-        uses: DeLaGuardo/setup-clojure@13.7.0
+        uses: DeLaGuardo/setup-clojure@13.8.0
         with:
           cli: latest
 
@@ -281,7 +281,7 @@ jobs:
       # The ternary keeps a single workflow expression for every entry.
       - name: Report coverage
         if: always()
-        uses: zgosalvez/github-actions-report-lcov@v7.2.1
+        uses: zgosalvez/github-actions-report-lcov@v7.2.4
         with:
           coverage-files: target/coverage/${{ startsWith(matrix.project, 'dev-') && 'development' || matrix.project }}/lcov.info
           minimum-coverage: ${{ startsWith(matrix.project, 'dev-') && 80 || 0 }}
@@ -332,7 +332,7 @@ jobs:
           java-version: "25"
 
       - name: Setup Clojure
-        uses: DeLaGuardo/setup-clojure@13.7.0
+        uses: DeLaGuardo/setup-clojure@13.8.0
         with:
           cli: latest
 
