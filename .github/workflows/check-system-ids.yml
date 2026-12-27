@@ -53,13 +53,25 @@ jobs:
       # Everything the event carries, not only what it changed: a
       # comment on a pull request whose body holds a real name should
       # say so, and the script names the line it found it on.
+      #
+      # Except a body Renovate wrote. It is upstream release notes,
+      # whose links carry other projects' build numbers and none of
+      # ours, and the check would fail every dependency pull request
+      # on them. Its titles are still read, and so is anything a person
+      # writes on one of its pull requests.
       - name: Check what this event carries
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
-          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_BODY: >-
+            ${{ github.event.pull_request.user.login != 'repldriven-renovate[bot]'
+            && github.event.pull_request.body || '' }}
           ISSUE_TITLE: ${{ github.event.issue.title }}
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          COMMENT_BODY: ${{ github.event.comment.body }}
+          ISSUE_BODY: >-
+            ${{ github.event.issue.user.login != 'repldriven-renovate[bot]'
+            && github.event.issue.body || '' }}
+          COMMENT_BODY: >-
+            ${{ github.event.comment.user.login != 'repldriven-renovate[bot]'
+            && github.event.comment.body || '' }}
           REVIEW_BODY: ${{ github.event.review.body }}
         run: |
           set -euo pipefail

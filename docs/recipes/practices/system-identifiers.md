@@ -105,6 +105,12 @@ request's title and body, an issue, a comment, a review. The private
 what it is for — but a description *of* a change to it is written in
 the public one.
 
+The one exception is a body Renovate writes, on its pull requests,
+its Dependency Dashboard or a comment. That text is upstream release
+notes, whose links carry other projects' build numbers and none of
+ours, so the workflow does not read it. It still reads Renovate's
+titles, and anything a person writes on one of its pull requests.
+
 ### When a real one belongs
 
 Rarely, and then say so with `system-id-ok` on the line. It is an
