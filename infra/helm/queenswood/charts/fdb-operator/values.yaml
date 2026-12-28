@@ -1,7 +1,7 @@
 ---
 image:
   repository: foundationdb/fdb-kubernetes-operator
-  tag: v2.33.0
+  tag: v2.41.0
   pullPolicy: IfNotPresent
 initContainers:
   # Each key is an FDB minor version and the init container copies
