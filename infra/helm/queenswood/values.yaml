@@ -17,7 +17,7 @@ image:
 # and a retagged upstream image cannot change what a release deploys.
 tools:
   k8s:
-    image: alpine/k8s:1.37.0@sha256:b421c2e9419edb98db39b6ab641669f4db7bb2acf354f22450c6b7e7176d1ff4
+    image: alpine/k8s:1.38.0@sha256:458c9a0c7d1d2b41405b932f03a55d0564b303d29ef65b6e7fbfdd0c989b47a9
   openssl:
     image: alpine/openssl:3.5.10@sha256:f401ae0371b85a817461243aed367f9381e71189c284c8939d6f0addd97ab002
 
@@ -301,7 +301,7 @@ postgres:
   provider: "off"
   port: 5432
   local:
-    image: postgres:18
+    image: postgres:19
     storage: 1Gi
     user: keycloak
     # Dev-only default. Anything real uses `cloudsql`, where no
