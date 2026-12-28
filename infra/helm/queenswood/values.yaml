@@ -19,7 +19,7 @@ tools:
   k8s:
     image: alpine/k8s:1.37.0@sha256:b421c2e9419edb98db39b6ab641669f4db7bb2acf354f22450c6b7e7176d1ff4
   openssl:
-    image: alpine/openssl:3.5.8@sha256:6aa2be0ed55a61fff35583e5763c2ea8288bcd3549d316b954b01eec32fb7006
+    image: alpine/openssl:3.5.8@sha256:3f25da71f70eba788067daac3f3df03bd1de7a7c52ed89fa93b94ad2c92d986b
 
 # -- Required secrets.
 secrets:
@@ -301,7 +301,7 @@ postgres:
   provider: "off"
   port: 5432
   local:
-    image: postgres:18
+    image: postgres:19
     storage: 1Gi
     user: keycloak
     # Dev-only default. Anything real uses `cloudsql`, where no
