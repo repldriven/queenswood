@@ -19,7 +19,7 @@ tools:
   k8s:
     image: alpine/k8s:1.38.0@sha256:458c9a0c7d1d2b41405b932f03a55d0564b303d29ef65b6e7fbfdd0c989b47a9
   openssl:
-    image: alpine/openssl:3.5.8@sha256:3f25da71f70eba788067daac3f3df03bd1de7a7c52ed89fa93b94ad2c92d986b
+    image: alpine/openssl:3.5.10@sha256:f401ae0371b85a817461243aed367f9381e71189c284c8939d6f0addd97ab002
 
 # -- Required secrets.
 secrets:
