@@ -40,7 +40,7 @@ dependencies:
   # SigNoz from its own repository: the services' OTLP traces land in its
   # collector, and ClickHouse keeps them.
   - name: signoz
-    version: "0.144.0"
+    version: "1.1.3"
     repository: "https://charts.signoz.io"
     condition: signoz.enabled
 

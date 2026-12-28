@@ -301,7 +301,7 @@ postgres:
   provider: "off"
   port: 5432
   local:
-    image: postgres:18
+    image: postgres:19
     storage: 1Gi
     user: keycloak
     # Dev-only default. Anything real uses `cloudsql`, where no
