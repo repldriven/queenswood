@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1.27
+# syntax=docker/dockerfile:1.29
 
 # Seeds BuildKit's Maven cache mount from a host `~/.m2`, passed as the
 # `m2` named build context.
