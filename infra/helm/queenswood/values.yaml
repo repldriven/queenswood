@@ -973,7 +973,7 @@ fdbOperator:
 # external broker.
 kafka:
   enabled: true
-  image: apache/kafka:4.3.1
+  image: apache/kafka:4.4.0
   # How many brokers, each also a controller. Three is the fewest that
   # replicate: every topic is then kept on three brokers and a send waits
   # on two of them, so one broker may be lost. One or two keep a copy per
