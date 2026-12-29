@@ -805,7 +805,7 @@ fdb:
     # organisation's ban on service-account keys stops being something
     # to get exempted from.
     proxy:
-      image: andrewgaul/s3proxy:4.1.1
+      image: andrewgaul/s3proxy:4.4.0
       # The project the bucket is in, which is the recovery project
       # rather than this instance's. Set per instance.
       projectId: ""
