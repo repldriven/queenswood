@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1.27
+# syntax=docker/dockerfile:1.29
 
 # Multi-stage build for any Queenswood service uberjar.
 # Pass PROJECT_NAME (e.g. api-service, cash-account-service)
